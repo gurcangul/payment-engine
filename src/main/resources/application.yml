@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: payment-engine
+
+server:
+  port: 8080
+
+# Demo amaçlı işlem başına limit (Chain of Responsibility -> LimitValidator)
+payment:
+  per-transaction-limit: 50000.00
